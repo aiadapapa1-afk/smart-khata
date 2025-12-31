@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>স্মার্ট খাতা প্রো</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://accounts.google.com/gsi/client" async defer></script>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>স্মার্ট খাতা প্রো</h1>
+            <div id="g_id_onload"
+                 data-client_id="1039509114347-n8lkhda3ibv4il4p67pqi7qkec58ccsb.apps.googleusercontent.com"
+                 data-callback="handleCredentialResponse"
+                 data-auto_prompt="false">
+            </div>
+            <div class="g_id_signin" data-type="standard" data-shape="rectangular" data-theme="filled_blue" data-text="signin_with" data-size="large" data-logo_alignment="left"></div>
+        </header>
+
+        <div class="card">
+            <h3>মোট হিসাব ও ঘরসমূহ</h3>
+            <div id="dashboard" class="summary">
+                </div>
+        </div>
+
+        <div class="card">
+            <h3>নতুন ঘর বা বক্স তৈরি করুন</h3>
+            <input type="text" id="catName" placeholder="যেমন: বাড়ি বানানো বা ব্যবসা">
+            <button onclick="addCategory()" style="background: #673ab7;">নতুন ঘর তৈরি করুন</button>
+        </div>
+
+        <div class="card">
+            <h3>টাকা ও বিবরণ দিন</h3>
+            <select id="selectCat"></select>
+            <input type="number" id="amount" placeholder="টাকার পরিমাণ">
+            <input type="text" id="note" placeholder="বিবরণ (যেমন: ইট কেনা)">
+            <button onclick="addTransaction()" style="background: #2196f3;">হিসাব সেভ করুন</button>
+        </div>
+
+        <div class="card">
+            <h3>বিস্তারিত লেনদেন তালিকা</h3>
+            <div id="history"></div>
+        </div>
+
+        <button onclick="syncOnline()" id="syncBtn" style="background: #ff5722; display:none; margin-top: 20px;">☁️ অনলাইনে আজীবনের জন্য সেভ করুন</button>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
